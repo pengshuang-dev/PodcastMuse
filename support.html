@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - PodMuse</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #1a1a1a;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2c2c2c;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #2c2c2c;
+            margin-bottom: 4px;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>PodMuse Support</h1>
+    <p class="last-updated">Last updated: 2026-12-18</p>
+
+    <h2>About the App</h2>
+    <p>PodMuse is a podcast player with on-device transcription and bilingual reading. It finds shows from the open podcast world, plays them with a full offline download pipeline, and gives every episode a transcript — the publisher's official transcript when available, otherwise live transcription generated on your device — plus a bilingual view translated on your device.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Where do transcripts come from?</h3>
+    <p>When a show publishes official transcripts, PodMuse uses them. Otherwise, the episode audio is transcribed on your device with Apple's SpeechTranscriber — nothing is uploaded. Which languages can be transcribed depends on your iOS version and the transcription packs your device offers.</p>
+
+    <h3>Why does some episode have no transcript?</h3>
+    <p>Usually one of these: the publisher provides no official transcript, the episode's language isn't supported by on-device transcription on your device, or transcription is turned off for that show. Transcription also needs the episode audio, so very recently published episodes may still be preparing.</p>
+
+    <h3>How does the bilingual view work?</h3>
+    <p>Translation uses Apple's on-device Translation framework. The first time you use a language pair, iOS downloads the corresponding language pack from Apple; the app can keep this to Wi-Fi only. After the pack is in place, translation runs offline on your device. Machine translation can be imperfect — treat it as a reading aid, not a certified translation.</p>
+
+    <h3>How do downloads and offline playback work?</h3>
+    <p>Download episodes to play them without a network. Downloads are progressive: you can start listening while the file is still arriving, and interrupted downloads resume. Turn on "Wi-Fi only downloads" in Settings to avoid cellular data usage.</p>
+
+    <h3>Transcription is slow or the device gets warm — is that a bug?</h3>
+    <p>No. Transcription runs entirely on your device and is computationally heavy, especially for long episodes. iOS may automatically slow or pause it when the device runs warm; it picks back up on its own.</p>
+
+    <h3>How do I free up storage?</h3>
+    <p>Open Settings for storage cleanup tools: clear audio caches and downloaded audio you no longer need. "Reset all local data" removes everything, including subscriptions, progress, transcripts, and settings, and takes effect after the app restarts.</p>
+
+    <h3>How do I report a bug or suggest a feature?</h3>
+    <p>Email us at <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>. Including your device model, iOS version, and what you were doing when the issue happened makes it much easier to fix.</p>
+
+    <div class="contact">
+        <h2>Contact</h2>
+        <p>Support: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a></p>
+    </div>
+</body>
+</html>
